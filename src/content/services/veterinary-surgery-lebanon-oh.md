@@ -2,8 +2,8 @@
 name: "Veterinary Surgery"
 customName: "Veterinary Surgery"
 serviceIcon: "../../assets/services/icons/surgery.svg"
-pageHeaderImage: "../../assets/services/surgery.jpg"
-pageHeaderImageAlt: "Dr. Hassel and a technician with a dog recovering from surgery, its leg bandaged"
+pageHeaderImage: "../../assets/gallery/dbx-7661-cat-blanket.jpg"
+pageHeaderImageAlt: "A technician comforting a cat wrapped in a soft blanket"
 contentBlocks:
   - body: "<h2>Veterinary Surgery in Lebanon, OH</h2><p>Trust Lebanon Small Animal Clinic for skilled, compassionate veterinary surgery in Lebanon. Our experienced team delivers advanced care, prioritizing your pet’s safety and comfort every step of the way.</p><h2>Understanding Veterinary Surgery</h2><p>Veterinary surgery is an essential part of advanced pet care, addressing a wide range of medical needs from spay and neuter to complex soft tissue and cancer procedures. Surgery can resolve injuries, remove masses, correct congenital defects, and treat life-threatening conditions. At Lebanon Small Animal Clinic, our veterinary team uses modern techniques and equipment to provide safe, effective surgical care for dogs, cats, and exotic pets. We understand that surgery can be stressful for pet owners, which is why we emphasize communication, pain management, and personalized treatment plans. Our surgical services in Lebanon are designed to help your pet recover quickly and return to a happy, healthy life. Whether your pet needs a routine procedure or a specialized operation, trust our compassionate professionals to deliver the expert care your loved one deserves.</p>"
     image: "../../assets/gallery/dbx-7610-surgical-packs.jpg"
