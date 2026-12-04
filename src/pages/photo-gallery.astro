@@ -7,7 +7,7 @@ import ContentPage from "../layouts/ContentPage.astro";
 import { galleryPhotos } from "../data/gallery";
 import banner from "../assets/gallery/team-hearts.jpg";
 
-const files = import.meta.glob<{ default: ImageMetadata }>("../assets/gallery/shoot-*.jpg", { eager: true });
+const files = import.meta.glob<{ default: ImageMetadata }>(["../assets/gallery/shoot-*.jpg", "../assets/gallery/dbx-*.jpg"], { eager: true });
 const photos = galleryPhotos
   .map((name) => files[`../assets/gallery/${name}`]?.default)
   .filter((img): img is ImageMetadata => Boolean(img));
