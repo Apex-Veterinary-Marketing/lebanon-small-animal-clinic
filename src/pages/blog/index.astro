@@ -3,7 +3,7 @@
 // the page shows a "coming soon" note instead of an empty grid.
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import PageHeaderBanner from "../../components/PageHeaderBanner.astro";
-import blogBanner from "../../assets/gallery/golden-dog-outside.jpg";
+import blogBanner from "../../assets/gallery/shoot-073.jpg";
 import BlogGrid from "../../components/BlogGrid.astro";
 import { getAllPosts } from "../../lib/data/blog";
 
@@ -11,7 +11,7 @@ const posts = await getAllPosts();
 ---
 
 <BaseLayout title="Blog | Lebanon Small Animal Clinic" titleTemplate="full" description="Looking for trusted pet care advice? Our blog offers practical tips, clinic updates & expert insights to help you keep your pet happy, healthy & thriving.">
-  <PageHeaderBanner heading="Pet care tips & clinic news" eyebrow="Blog" image={blogBanner} imageAlt="A golden dog outdoors with the care team" />
+  <PageHeaderBanner heading="Pet care tips & clinic news" eyebrow="Blog" image={blogBanner} imageAlt="Two goats grazing at the clinic" />
   <div class="page-section">
     {posts.length > 0 ? (
       <BlogGrid posts={posts} />
