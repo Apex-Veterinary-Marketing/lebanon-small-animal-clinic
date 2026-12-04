@@ -2,9 +2,8 @@
 name: "Allergy Testing"
 customName: "Allergy Testing"
 serviceIcon: "../../assets/services/icons/allergy-testing.svg"
-pageHeaderImage: "../../assets/gallery/dbx-7733-doodle-coat-check.jpg"
-pageHeaderImageAlt: "Dr. Hassel and a technician checking a doodle’s coat"
-pageHeaderImagePosition: "center 62%"
+pageHeaderImage: "../../assets/gallery/dbx-7130-shepherd-dr-t.jpg"
+pageHeaderImageAlt: "Dr. Tenenzapf greeting a German shepherd in the exam room"
 contentBlocks:
   - body: "<h2>Allergy Testing in Lebanon, OH</h2><p>Welcome to Lebanon Small Animal Clinic, where our experienced veterinary team provides thorough allergy testing in Lebanon, OH to help your pet live comfortably and itch-free.</p><h2>Understanding Allergy Testing</h2><p>Allergy testing helps identify the specific substances causing your pet’s allergic reactions. Pets can be allergic to pollen, dust, food, fleas, or even household products. These allergies often lead to chronic itching, skin infections, ear problems, and overall discomfort. Timely identification of triggers is essential for effective treatment and long-term relief.</p><p>Our veterinary professionals use advanced diagnostic methods to pinpoint the cause of your pet’s symptoms. By uncovering what’s making your dog, cat, or other companion animal uncomfortable, we can recommend tailored treatment options, such as environmental management, dietary changes, or targeted medications. This approach allows us to address the root cause rather than just the symptoms, improving your pet’s quality of life. If your pet is licking, scratching, or losing fur, allergy testing at Lebanon Small Animal Clinic can provide the answers you need.</p>"
     image: "../../assets/gallery/dbx-7737-doodle-exam.jpg"
