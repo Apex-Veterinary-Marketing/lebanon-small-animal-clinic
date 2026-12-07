@@ -2,8 +2,9 @@
 name: "Amputation Surgery"
 customName: "Amputation"
 serviceIcon: "../../assets/services/icons/amputation.svg"
-pageHeaderImage: "../../assets/services/stock/service-1-cover.jpg"
-pageHeaderImageAlt: "Yellow Labrador and a tabby cat lying together in the grass"
+pageHeaderImage: "../../assets/gallery/small-dog-pink-chair.jpg"
+pageHeaderImageAlt: "A small black and tan dog sitting on a pink chair"
+pageHeaderImagePosition: "center 70%"
 contentBlocks:
   - body: "<h2>Amputation Surgery in Lebanon, OH</h2><p>Lebanon Small Animal Clinic provides expert amputation surgery for pets in need, combining advanced surgical skill and compassionate care for families in Lebanon and beyond.</p><h2>Understanding Amputation Surgery</h2><p>Amputation is a surgical procedure to remove a limb or part of a limb due to trauma, severe infection, cancer, or irreparable injury. Although the idea of amputation can be overwhelming, this procedure can be life-saving and often allows pets to regain comfort and mobility when other treatments are not possible. Our veterinary team carefully evaluates each patient to determine if amputation is the best option, always prioritizing your pet's quality of life. Many pets adapt remarkably well after amputation, returning to an active, happy lifestyle. At Lebanon Small Animal Clinic, our team is experienced in performing amputation surgery with the utmost attention to pain management, safety, and post-operative care. We are here to answer your questions and support both you and your pet every step of the way.</p>"
     image: "../../assets/gallery/dbx-7613-surgical-team.jpg"
