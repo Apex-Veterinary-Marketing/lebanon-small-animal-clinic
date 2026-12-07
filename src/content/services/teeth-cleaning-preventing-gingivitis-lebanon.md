@@ -2,8 +2,8 @@
 name: "Teeth Cleaning - Preventing Gingivitis"
 customName: "Teeth Cleaning"
 serviceIcon: "../../assets/services/icons/dental-cleaning.svg"
-pageHeaderImage: "../../assets/services/stock/service-9-cover.jpg"
-pageHeaderImageAlt: "Yorkshire terrier mix resting in a dog bed"
+pageHeaderImage: "../../assets/gallery/dental-cleaning-tech.jpg"
+pageHeaderImageAlt: "Veterinary technician cleaning a dog's teeth with a dental scaler while dental x-rays display on a monitor"
 contentBlocks:
   - body: "<h2>Teeth Cleaning in Lebanon, OH</h2><p>Welcome to Lebanon Small Animal Clinic, your trusted partner for pet teeth cleaning in Lebanon, OH. Our experienced veterinary team is dedicated to keeping your pet healthy and happy.</p><h2>Understanding Teeth Cleaning for Pets</h2><p>Teeth cleaning is a vital part of your pet’s healthcare, helping to prevent gingivitis, dental disease, and the pain that comes with oral health problems. Over time, plaque and tartar build up on your pet’s teeth, leading to inflammation, gum recession, and potential tooth loss. Professional veterinary dental cleanings remove this buildup, protecting your pet’s mouth and overall wellness.</p><p>At Lebanon Small Animal Clinic, we use advanced technology and gentle techniques to deliver thorough, safe cleanings for dogs and cats. Our approach helps prevent gingivitis and other dental issues before they cause discomfort or affect your pet’s health. Clean teeth mean fresher breath, reduced risk of systemic infections, and a happier, more energetic companion. Routine dental care is a key part of lifelong wellness for pets of all ages.</p>"
     image: "../../assets/gallery/shoot-107.jpg"
