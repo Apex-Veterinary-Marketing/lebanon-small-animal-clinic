@@ -2,8 +2,8 @@
 name: "Dental Radiographs"
 customName: "Dental Radiographs"
 serviceIcon: "../../assets/services/icons/dental-radiography.svg"
-pageHeaderImage: "../../assets/services/stock/service-12-cover.jpg"
-pageHeaderImageAlt: "Black cat sitting on a blue sofa"
+pageHeaderImage: "../../assets/gallery/dental-xray-monitor.jpg"
+pageHeaderImageAlt: "Dental x-ray images displayed on a veterinary computer screen"
 contentBlocks:
   - body: "<h2>Dental Radiographs in Lebanon, OH</h2><p>Welcome to Lebanon Small Animal Clinic, your trusted source for advanced dental radiographs in Lebanon, OH. Our experienced veterinary team prioritizes your pet’s oral health and comfort.</p><h2>Understanding Dental Radiographs</h2><p>Dental radiographs, also known as dental X-rays, are a vital diagnostic tool that allows our veterinarians to see below the gumline and inside your pet’s teeth. Many dental problems in pets are hidden to the naked eye; dental radiographs help us identify tooth root infections, abscesses, bone loss, and other issues that can cause pain or lead to serious health concerns.</p><p>By using digital dental X-rays, our team can quickly and safely diagnose oral problems, even before they become visible or cause obvious symptoms. Early detection means less invasive treatments, improved comfort, and better long-term outcomes for your pet. Dental radiographs are an essential part of thorough veterinary dental care, ensuring we don’t miss issues that could affect your pet’s quality of life.</p><p>At Lebanon Small Animal Clinic, we take a compassionate, Fear Free approach to every dental procedure. Our veterinary professionals carefully tailor dental care to each pet’s needs, keeping them comfortable and stress-free throughout the process. Dental radiographs help us deliver precise, individualized treatment to keep your pet’s mouth healthy and pain-free.</p>"
     image: "../../assets/gallery/shoot-049.jpg"
