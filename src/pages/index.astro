@@ -204,6 +204,22 @@ const doctorRoles: Record<string, string> = {
     </div>
   </section>
 
+  <!-- VIDEO: the clinic's own 4-minute film (Dropbox shoot, Nov 2026) -->
+  <section class="home-section" aria-labelledby="clinic-video-heading">
+    <div class="home-container">
+      <div class="home-intro" data-reveal>
+        <p class="eyebrow">Inside our clinic</p>
+        <h2 id="clinic-video-heading">Meet the people who care for your pet</h2>
+        <p>Hear from our doctors and team, and take a look around the clinic before your first visit.</p>
+      </div>
+      <div class="clinic-video" data-reveal>
+        <video controls playsinline preload="none" poster="/videos/lebanon-small-animal-clinic-poster.jpg" width="1280" height="720">
+          <source src="/videos/lebanon-small-animal-clinic.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </div>
+  </section>
+
   <!-- DOCTORS -->
   {doctors.length > 0 && (
     <section class="home-section home-section--soft">
@@ -334,6 +350,8 @@ const doctorRoles: Record<string, string> = {
   .home-section--teal :global(:is(h3, p, button, a)) { color: inherit; }
   .home-intro { max-width: 44rem; margin: 0 auto var(--space-xl); text-align: center; }
   .home-intro p:last-child { margin-block-end: 0; }
+  .clinic-video { max-width: 60rem; margin-inline: auto; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-float); background: #000; }
+  .clinic-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
   .home-center { display: flex; justify-content: center; margin-block-start: var(--space-xl); }
   h2 { font-size: var(--font-size-3xl); line-height: 1.15; margin: 0 0 var(--space-md); }
 
