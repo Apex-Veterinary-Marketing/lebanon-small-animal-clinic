@@ -20,7 +20,12 @@ const teaser = (html?: string) => (html || "").replace(/<[^>]+>/g, " ").replace(
 const doctorRoles: Record<string, string> = {
   "dr-halley-hassel": "Owner & Veterinarian",
   "dr-jonathan-tenenzapf": "Associate Veterinarian",
+  "dr-erene-mihalas": "Certified Animal Chiropractor",
 };
+// Display order: owner, associate vet, then the chiropractor.
+const doctorOrder = ["dr-halley-hassel", "dr-jonathan-tenenzapf", "dr-erene-mihalas"];
+const rank = (id: string) => (doctorOrder.indexOf(id) + 1 || 99);
+doctors.sort((a, b) => rank(a.id) - rank(b.id));
 
 const clinicBlurbs = [
   {
