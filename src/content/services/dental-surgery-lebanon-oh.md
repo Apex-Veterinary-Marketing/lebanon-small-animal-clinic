@@ -2,8 +2,8 @@
 name: "Dental Surgery"
 customName: "Dental Surgery"
 serviceIcon: "../../assets/services/icons/dental-surgery.svg"
-pageHeaderImage: "../../assets/services/stock/service-14-cover.jpg"
-pageHeaderImageAlt: "Bengal cat lounging on a chair"
+pageHeaderImage: "../../assets/services/persian-cat-exam.jpg"
+pageHeaderImageAlt: "A veterinarian holding a fluffy orange Persian cat"
 contentBlocks:
   - body: "<h2>Dental Surgery in Lebanon, OH</h2><p>Welcome to Lebanon Small Animal Clinic, your trusted partner for compassionate, advanced dental surgery in Lebanon. Our veterinary team delivers expert care to help pets thrive.</p><h2>Understanding Dental Surgery</h2><p>Dental surgery addresses painful or advanced oral conditions in pets, restoring comfort and long-term health. Veterinary dental surgery ranges from simple tooth extractions to complex oral repairs and treatment of dental disease. Common reasons for pet dental surgery include fractured teeth, severe periodontal disease, oral tumors, and retained baby teeth. Untreated dental issues can lead to infection, chronic pain, or difficulty eating. Our veterinarians use modern diagnostics, digital dental radiographs, and gentle techniques to ensure safe, effective procedures. Dental surgery not only relieves pain and infection but also helps prevent complications that can impact your pet’s heart, liver, and kidneys. At Lebanon Small Animal Clinic, we prioritize your pet’s comfort and safety, with a Fear Free and Cat Friendly approach that minimizes stress for every patient. Our goal is to restore your pet’s quality of life and keep their smile healthy for years to come.</p>"
     image: "../../assets/gallery/shoot-2-08607.jpg"
