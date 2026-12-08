@@ -36,8 +36,11 @@ Dropbox file numbers that are out (December shoot): DSC_7160–7241, 7290–7322
 - Put photo work on the `staging` branch and send it to Sam for approval. Don't go straight to `main`.
 - Team photos: match people by the **name signs** in the headshot shoot
   (`client-docs/dropbox-edits-2026-12/Headshots`), never by guessing faces.
-- No real ultrasound photo exists that follows these rules yet. The client is sending one. Don't
-  use the golden-retriever-on-the-table photo for it.
+- Ultrasound: every "ultrasound in progress" photo in the shoots is Rocky (ShootProof 207–226,
+  even frames where she's out of view) or the golden on the surgery table (DSC_7530–7544). Use
+  `dbx-7548-ultrasound-machine.jpg` (the clinic's machine, no animal) until the client sends one.
+- Don't use the "Dr. Hassel showing an x-ray on a laptop" photos (DSC_7400 / 7408) on ultrasound or
+  ECG pages. Sam flagged them as "patient reviewing x-rays".
 
 If a review comment asks for a photo and the only match breaks a rule above, leave the photo
 as it is and ask the project owner (Constanza). Don't break the rule.
