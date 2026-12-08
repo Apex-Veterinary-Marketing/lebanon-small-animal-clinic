@@ -25,12 +25,16 @@ See `docs/photo-rules/do-not-use-examples.jpg` for what each of these looks like
 6. **Former staff:** the dark-ponytail tech with the Cavalier (old ShootProof shoot 007–010, 015).
    The OB form says not to show staff who have left. When in doubt about a person, ask.
 
-Dropbox file numbers that are out (December shoot): DSC_7160–7241, 7290–7322, 7496–7519,
-7530–7544, 7766, 7770.
+Dropbox file numbers that are out (December shoot): 7290–7322, 7496–7519, 7530–7544, 7766, 7770.
+DSC_7160–7241 needs a frame-by-frame look: some frames are fine and live (DSC_7160 and DSC_7223,
+which the client picked), so don't skip or use that range by number alone.
 
 ## Before you push photos
 
 - Look at **every** new photo full size, not only the thumbnail. Check the background too.
+- Check the crop at desktop AND phone width. No cut-off heads or faces: the client has flagged
+  this many times. The same photo is cropped differently as a wide banner, a 4:3 card and a tall
+  phone banner, so set `pageHeaderImagePosition` (or the page's position) and check all three.
 - The second shoot (`shoot-2-*`) and every later shoot can contain Rocky and the toller again.
   Renaming a file (e.g. `red-retriever-seated.jpg`) doesn't make it a different dog.
 - Put photo work on the `staging` branch and send it to Sam for approval. Don't go straight to `main`.
