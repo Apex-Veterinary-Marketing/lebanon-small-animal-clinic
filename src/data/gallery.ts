@@ -12,7 +12,6 @@ export const galleryPhotos = [
   "shoot-2-08531.jpg",
   "shoot-2-08442.jpg",
   "shoot-2-08703.jpg",
-  "shoot-2-08474.jpg",
   "shoot-2-08721.jpg",
   "shoot-2-08558.jpg",
   "shoot-2-08741.jpg",
