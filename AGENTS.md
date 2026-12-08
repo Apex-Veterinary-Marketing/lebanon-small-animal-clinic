@@ -27,6 +27,9 @@ piece already built and **no fixed visual design**. Each client gets their own f
 7. **Before a client review or launch, run `npm run check:launch`** and clear every ✖ (see *Pre-launch*).
 8. **Don't change an approved page while you're working on another one.** If a site-wide change would alter
    an approved page (homepage CTAs, nav), say so and ask first.
+9. **Lebanon photos: read `docs/PHOTO-RULES.md` before adding or swapping ANY image.** The client has
+   dogs that must never appear (one died on the table), no dogs in surgery/under anesthesia, and no
+   Christmas-decor exteriors. Look at every photo yourself before it goes to staging.
 
 ## Commands
 
